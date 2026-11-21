@@ -1,0 +1,812 @@
+nohup: no se tendrá en cuenta la entrada
+[1/30] RUN   N=1000 kademlia churn=2 rep=True  15:40:11
+[rep 1/10] N=1000 kademlia churn=2.0% rep=True seed=1002024660
+  -> success=0.912 msgs=11.4 hops=4.37 alive=0.896 time=9.03s
+[rep 2/10] N=1000 kademlia churn=2.0% rep=True seed=1002024661
+  -> success=0.917 msgs=10.6 hops=4.10 alive=0.902 time=9.08s
+[rep 3/10] N=1000 kademlia churn=2.0% rep=True seed=1002024662
+  -> success=0.888 msgs=12.3 hops=5.09 alive=0.903 time=8.78s
+[rep 4/10] N=1000 kademlia churn=2.0% rep=True seed=1002024663
+  -> success=0.860 msgs=13.8 hops=5.84 alive=0.885 time=9.06s
+[rep 5/10] N=1000 kademlia churn=2.0% rep=True seed=1002024664
+  -> success=0.892 msgs=12.7 hops=4.96 alive=0.897 time=9.19s
+[rep 6/10] N=1000 kademlia churn=2.0% rep=True seed=1002024665
+  -> success=0.948 msgs=9.9 hops=3.41 alive=0.899 time=9.18s
+[rep 7/10] N=1000 kademlia churn=2.0% rep=True seed=1002024666
+  -> success=0.897 msgs=11.7 hops=4.65 alive=0.902 time=9.35s
+[rep 8/10] N=1000 kademlia churn=2.0% rep=True seed=1002024667
+  -> success=0.903 msgs=11.5 hops=4.55 alive=0.892 time=8.86s
+[rep 9/10] N=1000 kademlia churn=2.0% rep=True seed=1002024668
+  -> success=0.848 msgs=13.8 hops=6.04 alive=0.905 time=8.75s
+[rep 10/10] N=1000 kademlia churn=2.0% rep=True seed=1002024669
+  -> success=0.880 msgs=12.4 hops=5.28 alive=0.900 time=8.66s
+
+Guardado en data/tmp_1000_kademlia_2_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True        0.8945     0.028567  12.008333   4.828667      0.8981
+        listo en 1m 31s
+[2/30] RUN   N=1000 kademlia churn=10 rep=True  15:41:42
+[rep 1/10] N=1000 kademlia churn=10.0% rep=True seed=1010030260
+  -> success=0.980 msgs=7.0 hops=1.95 alive=0.899 time=8.71s
+[rep 2/10] N=1000 kademlia churn=10.0% rep=True seed=1010030261
+  -> success=0.965 msgs=7.6 hops=2.35 alive=0.898 time=8.45s
+[rep 3/10] N=1000 kademlia churn=10.0% rep=True seed=1010030262
+  -> success=0.988 msgs=7.0 hops=2.00 alive=0.890 time=8.41s
+[rep 4/10] N=1000 kademlia churn=10.0% rep=True seed=1010030263
+  -> success=0.968 msgs=7.8 hops=2.42 alive=0.902 time=8.44s
+[rep 5/10] N=1000 kademlia churn=10.0% rep=True seed=1010030264
+  -> success=0.965 msgs=7.3 hops=2.29 alive=0.908 time=8.50s
+[rep 6/10] N=1000 kademlia churn=10.0% rep=True seed=1010030265
+  -> success=0.977 msgs=7.8 hops=2.36 alive=0.903 time=8.48s
+[rep 7/10] N=1000 kademlia churn=10.0% rep=True seed=1010030266
+  -> success=0.973 msgs=7.6 hops=2.28 alive=0.880 time=8.21s
+[rep 8/10] N=1000 kademlia churn=10.0% rep=True seed=1010030267
+  -> success=0.990 msgs=7.5 hops=2.08 alive=0.915 time=8.52s
+[rep 9/10] N=1000 kademlia churn=10.0% rep=True seed=1010030268
+  -> success=0.977 msgs=7.1 hops=2.08 alive=0.895 time=8.68s
+[rep 10/10] N=1000 kademlia churn=10.0% rep=True seed=1010030269
+  -> success=0.987 msgs=7.1 hops=2.00 alive=0.900 time=8.56s
+
+Guardado en data/tmp_1000_kademlia_10_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True         0.977      0.00929   7.371333   2.179167       0.899
+        listo en 1m 25s
+[3/30] RUN   N=5000 kademlia churn=2 rep=True  15:43:07
+[rep 1/10] N=5000 kademlia churn=2.0% rep=True seed=5002036660
+  -> success=0.967 msgs=11.5 hops=3.13 alive=0.903 time=22.84s
+[rep 2/10] N=5000 kademlia churn=2.0% rep=True seed=5002036661
+  -> success=0.970 msgs=11.2 hops=3.04 alive=0.905 time=23.62s
+[rep 3/10] N=5000 kademlia churn=2.0% rep=True seed=5002036662
+  -> success=0.967 msgs=11.3 hops=3.08 alive=0.902 time=23.33s
+[rep 4/10] N=5000 kademlia churn=2.0% rep=True seed=5002036663
+  -> success=0.962 msgs=11.5 hops=3.22 alive=0.905 time=23.43s
+[rep 5/10] N=5000 kademlia churn=2.0% rep=True seed=5002036664
+  -> success=0.963 msgs=11.2 hops=3.13 alive=0.913 time=23.38s
+[rep 6/10] N=5000 kademlia churn=2.0% rep=True seed=5002036665
+  -> success=0.978 msgs=11.0 hops=2.81 alive=0.906 time=23.33s
+[rep 7/10] N=5000 kademlia churn=2.0% rep=True seed=5002036666
+  -> success=0.977 msgs=10.4 hops=2.79 alive=0.902 time=23.18s
+[rep 8/10] N=5000 kademlia churn=2.0% rep=True seed=5002036667
+  -> success=0.968 msgs=11.3 hops=3.09 alive=0.901 time=23.78s
+[rep 9/10] N=5000 kademlia churn=2.0% rep=True seed=5002036668
+  -> success=0.955 msgs=12.1 hops=3.40 alive=0.910 time=23.63s
+[rep 10/10] N=5000 kademlia churn=2.0% rep=True seed=5002036669
+  -> success=0.965 msgs=11.6 hops=3.24 alive=0.906 time=23.80s
+
+Guardado en data/tmp_5000_kademlia_2_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True      0.967167     0.006852  11.308333   3.092167     0.90526
+        listo en 3m 56s
+[4/30] RUN   N=5000 kademlia churn=10 rep=True  15:47:03
+[rep 1/10] N=5000 kademlia churn=10.0% rep=True seed=5010042260
+  -> success=0.978 msgs=10.9 hops=2.52 alive=0.902 time=24.11s
+[rep 2/10] N=5000 kademlia churn=10.0% rep=True seed=5010042261
+  -> success=0.987 msgs=10.5 hops=2.46 alive=0.904 time=24.26s
+[rep 3/10] N=5000 kademlia churn=10.0% rep=True seed=5010042262
+  -> success=0.980 msgs=11.2 hops=2.70 alive=0.901 time=24.10s
+[rep 4/10] N=5000 kademlia churn=10.0% rep=True seed=5010042263
+  -> success=0.982 msgs=11.3 hops=2.66 alive=0.904 time=24.26s
+[rep 5/10] N=5000 kademlia churn=10.0% rep=True seed=5010042264
+  -> success=0.985 msgs=11.5 hops=2.63 alive=0.902 time=24.01s
+[rep 6/10] N=5000 kademlia churn=10.0% rep=True seed=5010042265
+  -> success=0.985 msgs=11.1 hops=2.60 alive=0.906 time=24.14s
+[rep 7/10] N=5000 kademlia churn=10.0% rep=True seed=5010042266
+  -> success=0.982 msgs=11.3 hops=2.60 alive=0.907 time=24.25s
+[rep 8/10] N=5000 kademlia churn=10.0% rep=True seed=5010042267
+  -> success=0.985 msgs=10.9 hops=2.53 alive=0.897 time=24.10s
+[rep 9/10] N=5000 kademlia churn=10.0% rep=True seed=5010042268
+  -> success=0.992 msgs=11.1 hops=2.65 alive=0.906 time=24.21s
+[rep 10/10] N=5000 kademlia churn=10.0% rep=True seed=5010042269
+  -> success=0.983 msgs=10.9 hops=2.61 alive=0.901 time=24.25s
+
+Guardado en data/tmp_5000_kademlia_10_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True      0.983833     0.003772     11.056   2.594333     0.90296
+        listo en 4m 3s
+[5/30] RUN   N=10000 kademlia churn=2 rep=True  15:51:06
+[rep 1/10] N=10000 kademlia churn=2.0% rep=True seed=10002051660
+  -> success=0.978 msgs=13.1 hops=3.23 alive=0.904 time=29.08s
+[rep 2/10] N=10000 kademlia churn=2.0% rep=True seed=10002051661
+  -> success=0.970 msgs=13.1 hops=3.31 alive=0.900 time=29.27s
+[rep 3/10] N=10000 kademlia churn=2.0% rep=True seed=10002051662
+  -> success=0.982 msgs=13.1 hops=3.19 alive=0.904 time=29.31s
+[rep 4/10] N=10000 kademlia churn=2.0% rep=True seed=10002051663
+  -> success=0.972 msgs=13.0 hops=3.27 alive=0.903 time=29.58s
+[rep 5/10] N=10000 kademlia churn=2.0% rep=True seed=10002051664
+  -> success=0.967 msgs=13.3 hops=3.46 alive=0.902 time=29.54s
+[rep 6/10] N=10000 kademlia churn=2.0% rep=True seed=10002051665
+  -> success=0.973 msgs=13.3 hops=3.31 alive=0.902 time=29.35s
+[rep 7/10] N=10000 kademlia churn=2.0% rep=True seed=10002051666
+  -> success=0.962 msgs=13.3 hops=3.49 alive=0.904 time=30.46s
+[rep 8/10] N=10000 kademlia churn=2.0% rep=True seed=10002051667
+  -> success=0.977 msgs=13.6 hops=3.30 alive=0.900 time=29.52s
+[rep 9/10] N=10000 kademlia churn=2.0% rep=True seed=10002051668
+  -> success=0.972 msgs=13.1 hops=3.33 alive=0.904 time=29.31s
+[rep 10/10] N=10000 kademlia churn=2.0% rep=True seed=10002051669
+  -> success=0.992 msgs=12.9 hops=2.94 alive=0.897 time=29.59s
+
+Guardado en data/tmp_10000_kademlia_2_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True      0.974333     0.008359  13.178667   3.283833      0.9022
+        listo en 4m 56s
+[6/30] RUN   N=10000 kademlia churn=10 rep=True  15:56:02
+[rep 1/10] N=10000 kademlia churn=10.0% rep=True seed=10010057260
+  -> success=0.963 msgs=15.1 hops=3.54 alive=0.897 time=31.86s
+[rep 2/10] N=10000 kademlia churn=10.0% rep=True seed=10010057261
+  -> success=0.988 msgs=15.6 hops=3.40 alive=0.897 time=31.77s
+[rep 3/10] N=10000 kademlia churn=10.0% rep=True seed=10010057262
+  -> success=0.973 msgs=14.7 hops=3.26 alive=0.902 time=32.05s
+[rep 4/10] N=10000 kademlia churn=10.0% rep=True seed=10010057263
+  -> success=0.980 msgs=15.2 hops=3.46 alive=0.904 time=31.71s
+[rep 5/10] N=10000 kademlia churn=10.0% rep=True seed=10010057264
+  -> success=0.983 msgs=15.3 hops=3.34 alive=0.903 time=32.18s
+[rep 6/10] N=10000 kademlia churn=10.0% rep=True seed=10010057265
+  -> success=0.978 msgs=14.9 hops=3.33 alive=0.893 time=31.96s
+[rep 7/10] N=10000 kademlia churn=10.0% rep=True seed=10010057266
+  -> success=0.970 msgs=14.9 hops=3.31 alive=0.904 time=31.87s
+[rep 8/10] N=10000 kademlia churn=10.0% rep=True seed=10010057267
+  -> success=0.975 msgs=15.0 hops=3.47 alive=0.906 time=31.88s
+[rep 9/10] N=10000 kademlia churn=10.0% rep=True seed=10010057268
+  -> success=0.985 msgs=14.8 hops=3.13 alive=0.899 time=31.87s
+[rep 10/10] N=10000 kademlia churn=10.0% rep=True seed=10010057269
+  -> success=0.978 msgs=14.8 hops=3.41 alive=0.900 time=31.84s
+
+Guardado en data/tmp_10000_kademlia_10_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True        0.9775     0.007422  15.041333   3.364667     0.90047
+        listo en 5m 21s
+[7/30] RUN   N=25000 kademlia churn=2 rep=True  16:01:23
+[rep 1/10] N=25000 kademlia churn=2.0% rep=True seed=25002096660
+  -> success=0.970 msgs=18.6 hops=4.31 alive=0.902 time=40.88s
+[rep 2/10] N=25000 kademlia churn=2.0% rep=True seed=25002096661
+  -> success=0.965 msgs=17.7 hops=4.10 alive=0.903 time=40.56s
+[rep 3/10] N=25000 kademlia churn=2.0% rep=True seed=25002096662
+  -> success=0.948 msgs=18.8 hops=4.58 alive=0.903 time=40.57s
+[rep 4/10] N=25000 kademlia churn=2.0% rep=True seed=25002096663
+  -> success=0.973 msgs=18.1 hops=4.05 alive=0.901 time=41.08s
+[rep 5/10] N=25000 kademlia churn=2.0% rep=True seed=25002096664
+  -> success=0.978 msgs=17.4 hops=3.93 alive=0.902 time=40.31s
+[rep 6/10] N=25000 kademlia churn=2.0% rep=True seed=25002096665
+  -> success=0.983 msgs=18.2 hops=3.92 alive=0.903 time=40.98s
+[rep 7/10] N=25000 kademlia churn=2.0% rep=True seed=25002096666
+  -> success=0.970 msgs=18.1 hops=4.08 alive=0.901 time=41.25s
+[rep 8/10] N=25000 kademlia churn=2.0% rep=True seed=25002096667
+  -> success=0.958 msgs=18.8 hops=4.42 alive=0.901 time=40.71s
+[rep 9/10] N=25000 kademlia churn=2.0% rep=True seed=25002096668
+  -> success=0.952 msgs=18.6 hops=4.51 alive=0.902 time=41.10s
+[rep 10/10] N=25000 kademlia churn=2.0% rep=True seed=25002096669
+  -> success=0.968 msgs=17.6 hops=4.09 alive=0.899 time=41.25s
+
+Guardado en data/tmp_25000_kademlia_2_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True      0.966667     0.011139  18.192667     4.1995    0.901576
+        listo en 6m 53s
+[8/30] RUN   N=25000 kademlia churn=10 rep=True  16:08:16
+[rep 1/10] N=25000 kademlia churn=10.0% rep=True seed=25010102260
+  -> success=0.947 msgs=23.9 hops=5.29 alive=0.898 time=46.06s
+[rep 2/10] N=25000 kademlia churn=10.0% rep=True seed=25010102261
+  -> success=0.945 msgs=23.2 hops=5.27 alive=0.897 time=46.23s
+[rep 3/10] N=25000 kademlia churn=10.0% rep=True seed=25010102262
+  -> success=0.965 msgs=23.6 hops=5.13 alive=0.898 time=45.94s
+[rep 4/10] N=25000 kademlia churn=10.0% rep=True seed=25010102263
+  -> success=0.947 msgs=23.5 hops=5.41 alive=0.899 time=46.71s
+[rep 5/10] N=25000 kademlia churn=10.0% rep=True seed=25010102264
+  -> success=0.932 msgs=23.9 hops=5.44 alive=0.899 time=46.04s
+[rep 6/10] N=25000 kademlia churn=10.0% rep=True seed=25010102265
+  -> success=0.955 msgs=22.9 hops=5.06 alive=0.899 time=47.28s
+[rep 7/10] N=25000 kademlia churn=10.0% rep=True seed=25010102266
+  -> success=0.940 msgs=23.5 hops=5.20 alive=0.902 time=46.76s
+[rep 8/10] N=25000 kademlia churn=10.0% rep=True seed=25010102267
+  -> success=0.957 msgs=23.9 hops=5.35 alive=0.897 time=45.88s
+[rep 9/10] N=25000 kademlia churn=10.0% rep=True seed=25010102268
+  -> success=0.938 msgs=22.7 hops=5.19 alive=0.901 time=46.66s
+[rep 10/10] N=25000 kademlia churn=10.0% rep=True seed=25010102269
+  -> success=0.940 msgs=23.9 hops=5.52 alive=0.899 time=46.27s
+
+Guardado en data/tmp_25000_kademlia_10_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True        0.9465     0.009952     23.489     5.2855    0.898924
+        listo en 7m 47s
+[9/30] RUN   N=50000 kademlia churn=2 rep=True  16:16:03
+[rep 1/10] N=50000 kademlia churn=2.0% rep=True seed=50002171660
+  -> success=0.955 msgs=23.9 hops=5.32 alive=0.901 time=57.66s
+[rep 2/10] N=50000 kademlia churn=2.0% rep=True seed=50002171661
+  -> success=0.967 msgs=24.1 hops=5.21 alive=0.904 time=57.85s
+[rep 3/10] N=50000 kademlia churn=2.0% rep=True seed=50002171662
+  -> success=0.958 msgs=23.4 hops=5.33 alive=0.902 time=57.43s
+[rep 4/10] N=50000 kademlia churn=2.0% rep=True seed=50002171663
+  -> success=0.965 msgs=24.1 hops=5.16 alive=0.900 time=57.54s
+[rep 5/10] N=50000 kademlia churn=2.0% rep=True seed=50002171664
+  -> success=0.957 msgs=22.6 hops=5.21 alive=0.901 time=57.88s
+[rep 6/10] N=50000 kademlia churn=2.0% rep=True seed=50002171665
+  -> success=0.962 msgs=24.3 hops=5.33 alive=0.901 time=57.06s
+[rep 7/10] N=50000 kademlia churn=2.0% rep=True seed=50002171666
+  -> success=0.963 msgs=23.8 hops=5.22 alive=0.902 time=58.28s
+[rep 8/10] N=50000 kademlia churn=2.0% rep=True seed=50002171667
+  -> success=0.967 msgs=23.2 hops=5.13 alive=0.901 time=60.01s
+[rep 9/10] N=50000 kademlia churn=2.0% rep=True seed=50002171668
+  -> success=0.958 msgs=24.8 hops=5.46 alive=0.900 time=59.10s
+[rep 10/10] N=50000 kademlia churn=2.0% rep=True seed=50002171669
+  -> success=0.960 msgs=25.1 hops=5.51 alive=0.902 time=57.72s
+
+Guardado en data/tmp_50000_kademlia_2_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True      0.961167     0.004161  23.906333   5.287167    0.901408
+        listo en 9m 47s
+[10/30] RUN   N=50000 kademlia churn=10 rep=True  16:25:50
+[rep 1/10] N=50000 kademlia churn=10.0% rep=True seed=50010177260
+  -> success=0.900 msgs=32.8 hops=7.76 alive=0.903 time=64.86s
+[rep 2/10] N=50000 kademlia churn=10.0% rep=True seed=50010177261
+  -> success=0.832 msgs=34.2 hops=9.08 alive=0.900 time=63.89s
+[rep 3/10] N=50000 kademlia churn=10.0% rep=True seed=50010177262
+  -> success=0.877 msgs=34.1 hops=8.40 alive=0.900 time=63.20s
+[rep 4/10] N=50000 kademlia churn=10.0% rep=True seed=50010177263
+  -> success=0.878 msgs=32.9 hops=8.04 alive=0.900 time=63.29s
+[rep 5/10] N=50000 kademlia churn=10.0% rep=True seed=50010177264
+  -> success=0.873 msgs=32.4 hops=8.00 alive=0.900 time=63.58s
+[rep 6/10] N=50000 kademlia churn=10.0% rep=True seed=50010177265
+  -> success=0.880 msgs=32.4 hops=8.02 alive=0.900 time=62.89s
+[rep 7/10] N=50000 kademlia churn=10.0% rep=True seed=50010177266
+  -> success=0.873 msgs=33.6 hops=8.15 alive=0.897 time=63.59s
+[rep 8/10] N=50000 kademlia churn=10.0% rep=True seed=50010177267
+  -> success=0.900 msgs=31.5 hops=7.50 alive=0.899 time=63.53s
+[rep 9/10] N=50000 kademlia churn=10.0% rep=True seed=50010177268
+  -> success=0.863 msgs=33.2 hops=8.36 alive=0.899 time=63.73s
+[rep 10/10] N=50000 kademlia churn=10.0% rep=True seed=50010177269
+  -> success=0.895 msgs=32.9 hops=7.64 alive=0.899 time=62.66s
+
+Guardado en data/tmp_50000_kademlia_10_--replication.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia         True      0.877167      0.02017  32.995667   8.094667    0.899768
+        listo en 10m 41s
+[11/30] RUN   N=1000 kademlia churn=2 rep=False  16:36:31
+[rep 1/10] N=1000 kademlia churn=2.0% rep=False seed=1002024660
+  -> success=0.877 msgs=16.0 hops=5.89 alive=0.896 time=8.04s
+[rep 2/10] N=1000 kademlia churn=2.0% rep=False seed=1002024661
+  -> success=0.850 msgs=17.1 hops=6.60 alive=0.902 time=8.24s
+[rep 3/10] N=1000 kademlia churn=2.0% rep=False seed=1002024662
+  -> success=0.860 msgs=16.9 hops=6.49 alive=0.903 time=7.97s
+[rep 4/10] N=1000 kademlia churn=2.0% rep=False seed=1002024663
+  -> success=0.833 msgs=17.9 hops=7.13 alive=0.885 time=8.19s
+[rep 5/10] N=1000 kademlia churn=2.0% rep=False seed=1002024664
+  -> success=0.855 msgs=17.3 hops=6.47 alive=0.897 time=8.28s
+[rep 6/10] N=1000 kademlia churn=2.0% rep=False seed=1002024665
+  -> success=0.933 msgs=13.8 hops=4.36 alive=0.899 time=8.09s
+[rep 7/10] N=1000 kademlia churn=2.0% rep=False seed=1002024666
+  -> success=0.835 msgs=17.6 hops=6.95 alive=0.902 time=8.21s
+[rep 8/10] N=1000 kademlia churn=2.0% rep=False seed=1002024667
+  -> success=0.817 msgs=17.9 hops=7.43 alive=0.892 time=8.18s
+[rep 9/10] N=1000 kademlia churn=2.0% rep=False seed=1002024668
+  -> success=0.792 msgs=19.3 hops=8.15 alive=0.905 time=8.00s
+[rep 10/10] N=1000 kademlia churn=2.0% rep=False seed=1002024669
+  -> success=0.850 msgs=16.7 hops=6.63 alive=0.900 time=7.94s
+
+Guardado en data/tmp_1000_kademlia_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.850167     0.037708  17.050333   6.608833      0.8981
+        listo en 1m 22s
+[12/30] RUN   N=1000 kademlia churn=10 rep=False  16:37:53
+[rep 1/10] N=1000 kademlia churn=10.0% rep=False seed=1010030260
+  -> success=0.645 msgs=25.9 hops=12.19 alive=0.899 time=8.41s
+[rep 2/10] N=1000 kademlia churn=10.0% rep=False seed=1010030261
+  -> success=0.643 msgs=25.7 hops=11.99 alive=0.898 time=8.16s
+[rep 3/10] N=1000 kademlia churn=10.0% rep=False seed=1010030262
+  -> success=0.662 msgs=25.7 hops=12.00 alive=0.890 time=8.10s
+[rep 4/10] N=1000 kademlia churn=10.0% rep=False seed=1010030263
+  -> success=0.698 msgs=23.7 hops=10.73 alive=0.902 time=8.05s
+[rep 5/10] N=1000 kademlia churn=10.0% rep=False seed=1010030264
+  -> success=0.705 msgs=22.4 hops=10.26 alive=0.908 time=8.06s
+[rep 6/10] N=1000 kademlia churn=10.0% rep=False seed=1010030265
+  -> success=0.690 msgs=24.1 hops=11.13 alive=0.903 time=8.06s
+[rep 7/10] N=1000 kademlia churn=10.0% rep=False seed=1010030266
+  -> success=0.710 msgs=23.8 hops=10.45 alive=0.880 time=7.84s
+[rep 8/10] N=1000 kademlia churn=10.0% rep=False seed=1010030267
+  -> success=0.733 msgs=23.0 hops=9.94 alive=0.915 time=8.15s
+[rep 9/10] N=1000 kademlia churn=10.0% rep=False seed=1010030268
+  -> success=0.737 msgs=22.7 hops=9.73 alive=0.895 time=8.17s
+[rep 10/10] N=1000 kademlia churn=10.0% rep=False seed=1010030269
+  -> success=0.715 msgs=24.2 hops=10.55 alive=0.900 time=8.20s
+
+Guardado en data/tmp_1000_kademlia_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.693833      0.03372  24.124333  10.897333       0.899
+        listo en 1m 22s
+[13/30] RUN   N=5000 kademlia churn=2 rep=False  16:39:15
+[rep 1/10] N=5000 kademlia churn=2.0% rep=False seed=5002036660
+  -> success=0.922 msgs=20.0 hops=5.49 alive=0.903 time=20.82s
+[rep 2/10] N=5000 kademlia churn=2.0% rep=False seed=5002036661
+  -> success=0.865 msgs=20.8 hops=6.83 alive=0.905 time=21.11s
+[rep 3/10] N=5000 kademlia churn=2.0% rep=False seed=5002036662
+  -> success=0.907 msgs=19.7 hops=5.72 alive=0.902 time=21.10s
+[rep 4/10] N=5000 kademlia churn=2.0% rep=False seed=5002036663
+  -> success=0.933 msgs=18.7 hops=4.98 alive=0.905 time=21.27s
+[rep 5/10] N=5000 kademlia churn=2.0% rep=False seed=5002036664
+  -> success=0.878 msgs=21.0 hops=6.55 alive=0.913 time=21.17s
+[rep 6/10] N=5000 kademlia churn=2.0% rep=False seed=5002036665
+  -> success=0.938 msgs=18.3 hops=4.88 alive=0.906 time=21.01s
+[rep 7/10] N=5000 kademlia churn=2.0% rep=False seed=5002036666
+  -> success=0.907 msgs=18.3 hops=5.52 alive=0.902 time=20.98s
+[rep 8/10] N=5000 kademlia churn=2.0% rep=False seed=5002036667
+  -> success=0.927 msgs=18.9 hops=5.19 alive=0.901 time=21.26s
+[rep 9/10] N=5000 kademlia churn=2.0% rep=False seed=5002036668
+  -> success=0.902 msgs=20.9 hops=5.97 alive=0.910 time=21.28s
+[rep 10/10] N=5000 kademlia churn=2.0% rep=False seed=5002036669
+  -> success=0.922 msgs=18.7 hops=5.36 alive=0.906 time=21.17s
+
+Guardado en data/tmp_5000_kademlia_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False          0.91     0.023609  19.526667     5.6485     0.90526
+        listo en 3m 32s
+[14/30] RUN   N=5000 kademlia churn=10 rep=False  16:42:47
+[rep 1/10] N=5000 kademlia churn=10.0% rep=False seed=5010042260
+  -> success=0.530 msgs=35.5 hops=15.72 alive=0.902 time=22.17s
+[rep 2/10] N=5000 kademlia churn=10.0% rep=False seed=5010042261
+  -> success=0.598 msgs=32.8 hops=14.10 alive=0.904 time=22.21s
+[rep 3/10] N=5000 kademlia churn=10.0% rep=False seed=5010042262
+  -> success=0.613 msgs=32.6 hops=13.60 alive=0.901 time=22.13s
+[rep 4/10] N=5000 kademlia churn=10.0% rep=False seed=5010042263
+  -> success=0.627 msgs=31.8 hops=13.23 alive=0.904 time=22.21s
+[rep 5/10] N=5000 kademlia churn=10.0% rep=False seed=5010042264
+  -> success=0.620 msgs=32.1 hops=13.44 alive=0.902 time=22.02s
+[rep 6/10] N=5000 kademlia churn=10.0% rep=False seed=5010042265
+  -> success=0.592 msgs=33.2 hops=14.35 alive=0.906 time=22.17s
+[rep 7/10] N=5000 kademlia churn=10.0% rep=False seed=5010042266
+  -> success=0.618 msgs=33.4 hops=13.69 alive=0.907 time=22.27s
+[rep 8/10] N=5000 kademlia churn=10.0% rep=False seed=5010042267
+  -> success=0.490 msgs=36.7 hops=16.90 alive=0.897 time=22.31s
+[rep 9/10] N=5000 kademlia churn=10.0% rep=False seed=5010042268
+  -> success=0.673 msgs=31.1 hops=12.48 alive=0.906 time=22.31s
+[rep 10/10] N=5000 kademlia churn=10.0% rep=False seed=5010042269
+  -> success=0.532 msgs=34.0 hops=15.70 alive=0.901 time=22.34s
+
+Guardado en data/tmp_5000_kademlia_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.589333     0.055384     33.311  14.320333     0.90296
+        listo en 3m 43s
+[15/30] RUN   N=10000 kademlia churn=2 rep=False  16:46:30
+[rep 1/10] N=10000 kademlia churn=2.0% rep=False seed=10002051660
+  -> success=0.885 msgs=27.7 hops=7.55 alive=0.904 time=26.93s
+[rep 2/10] N=10000 kademlia churn=2.0% rep=False seed=10002051661
+  -> success=0.880 msgs=25.2 hops=7.10 alive=0.900 time=26.73s
+[rep 3/10] N=10000 kademlia churn=2.0% rep=False seed=10002051662
+  -> success=0.827 msgs=28.7 hops=8.93 alive=0.904 time=26.83s
+[rep 4/10] N=10000 kademlia churn=2.0% rep=False seed=10002051663
+  -> success=0.892 msgs=25.2 hops=6.93 alive=0.903 time=27.06s
+[rep 5/10] N=10000 kademlia churn=2.0% rep=False seed=10002051664
+  -> success=0.873 msgs=26.1 hops=7.48 alive=0.902 time=27.31s
+[rep 6/10] N=10000 kademlia churn=2.0% rep=False seed=10002051665
+  -> success=0.868 msgs=27.0 hops=7.68 alive=0.902 time=27.22s
+[rep 7/10] N=10000 kademlia churn=2.0% rep=False seed=10002051666
+  -> success=0.877 msgs=26.9 hops=7.52 alive=0.904 time=27.20s
+[rep 8/10] N=10000 kademlia churn=2.0% rep=False seed=10002051667
+  -> success=0.923 msgs=26.3 hops=6.49 alive=0.900 time=27.32s
+[rep 9/10] N=10000 kademlia churn=2.0% rep=False seed=10002051668
+  -> success=0.910 msgs=24.7 hops=6.48 alive=0.904 time=27.11s
+[rep 10/10] N=10000 kademlia churn=2.0% rep=False seed=10002051669
+  -> success=0.890 msgs=25.9 hops=7.17 alive=0.897 time=27.10s
+
+Guardado en data/tmp_10000_kademlia_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False        0.8825     0.025847  26.372667      7.333      0.9022
+        listo en 4m 33s
+[16/30] RUN   N=10000 kademlia churn=10 rep=False  16:51:03
+[rep 1/10] N=10000 kademlia churn=10.0% rep=False seed=10010057260
+  -> success=0.538 msgs=38.7 hops=15.78 alive=0.897 time=29.51s
+[rep 2/10] N=10000 kademlia churn=10.0% rep=False seed=10010057261
+  -> success=0.612 msgs=38.9 hops=14.68 alive=0.897 time=29.48s
+[rep 3/10] N=10000 kademlia churn=10.0% rep=False seed=10010057262
+  -> success=0.613 msgs=36.9 hops=14.00 alive=0.902 time=29.77s
+[rep 4/10] N=10000 kademlia churn=10.0% rep=False seed=10010057263
+  -> success=0.535 msgs=39.1 hops=16.20 alive=0.904 time=29.61s
+[rep 5/10] N=10000 kademlia churn=10.0% rep=False seed=10010057264
+  -> success=0.485 msgs=43.1 hops=17.61 alive=0.903 time=29.97s
+[rep 6/10] N=10000 kademlia churn=10.0% rep=False seed=10010057265
+  -> success=0.447 msgs=43.6 hops=18.57 alive=0.893 time=29.68s
+[rep 7/10] N=10000 kademlia churn=10.0% rep=False seed=10010057266
+  -> success=0.550 msgs=41.2 hops=15.96 alive=0.904 time=29.69s
+[rep 8/10] N=10000 kademlia churn=10.0% rep=False seed=10010057267
+  -> success=0.458 msgs=42.6 hops=18.07 alive=0.906 time=29.79s
+[rep 9/10] N=10000 kademlia churn=10.0% rep=False seed=10010057268
+  -> success=0.527 msgs=40.7 hops=16.45 alive=0.899 time=29.67s
+[rep 10/10] N=10000 kademlia churn=10.0% rep=False seed=10010057269
+  -> success=0.518 msgs=41.4 hops=16.91 alive=0.900 time=29.82s
+
+Guardado en data/tmp_10000_kademlia_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.528333     0.056108  40.627333     16.423     0.90047
+        listo en 4m 58s
+[17/30] RUN   N=25000 kademlia churn=2 rep=False  16:56:01
+[rep 1/10] N=25000 kademlia churn=2.0% rep=False seed=25002096660
+  -> success=0.635 msgs=44.0 hops=14.86 alive=0.902 time=37.70s
+[rep 2/10] N=25000 kademlia churn=2.0% rep=False seed=25002096661
+  -> success=0.615 msgs=44.3 hops=15.20 alive=0.903 time=37.53s
+[rep 3/10] N=25000 kademlia churn=2.0% rep=False seed=25002096662
+  -> success=0.658 msgs=44.6 hops=14.40 alive=0.903 time=37.61s
+[rep 4/10] N=25000 kademlia churn=2.0% rep=False seed=25002096663
+  -> success=0.708 msgs=41.3 hops=12.95 alive=0.901 time=40.17s
+[rep 5/10] N=25000 kademlia churn=2.0% rep=False seed=25002096664
+  -> success=0.627 msgs=43.8 hops=15.03 alive=0.902 time=24.62s
+[rep 6/10] N=25000 kademlia churn=2.0% rep=False seed=25002096665
+  -> success=0.698 msgs=43.1 hops=13.52 alive=0.903 time=23.35s
+[rep 7/10] N=25000 kademlia churn=2.0% rep=False seed=25002096666
+  -> success=0.622 msgs=44.3 hops=15.08 alive=0.901 time=23.49s
+[rep 8/10] N=25000 kademlia churn=2.0% rep=False seed=25002096667
+  -> success=0.580 msgs=45.9 hops=16.10 alive=0.901 time=23.14s
+[rep 9/10] N=25000 kademlia churn=2.0% rep=False seed=25002096668
+  -> success=0.643 msgs=43.9 hops=14.59 alive=0.902 time=23.36s
+[rep 10/10] N=25000 kademlia churn=2.0% rep=False seed=25002096669
+  -> success=0.640 msgs=43.4 hops=14.74 alive=0.899 time=23.37s
+
+Guardado en data/tmp_25000_kademlia_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.642667      0.03817  43.862333     14.647    0.901576
+        listo en 4m 57s
+[18/30] RUN   N=25000 kademlia churn=10 rep=False  17:00:58
+[rep 1/10] N=25000 kademlia churn=10.0% rep=False seed=25010102260
+  -> success=0.365 msgs=53.2 hops=20.91 alive=0.898 time=26.54s
+[rep 2/10] N=25000 kademlia churn=10.0% rep=False seed=25010102261
+  -> success=0.362 msgs=53.8 hops=21.13 alive=0.897 time=26.57s
+[rep 3/10] N=25000 kademlia churn=10.0% rep=False seed=25010102262
+  -> success=0.410 msgs=51.8 hops=20.04 alive=0.898 time=26.43s
+[rep 4/10] N=25000 kademlia churn=10.0% rep=False seed=25010102263
+  -> success=0.290 msgs=54.4 hops=22.70 alive=0.899 time=26.89s
+[rep 5/10] N=25000 kademlia churn=10.0% rep=False seed=25010102264
+  -> success=0.395 msgs=51.6 hops=20.00 alive=0.899 time=26.45s
+[rep 6/10] N=25000 kademlia churn=10.0% rep=False seed=25010102265
+  -> success=0.363 msgs=53.5 hops=21.08 alive=0.899 time=26.83s
+[rep 7/10] N=25000 kademlia churn=10.0% rep=False seed=25010102266
+  -> success=0.420 msgs=51.6 hops=19.48 alive=0.902 time=26.73s
+[rep 8/10] N=25000 kademlia churn=10.0% rep=False seed=25010102267
+  -> success=0.430 msgs=52.0 hops=19.74 alive=0.897 time=26.34s
+[rep 9/10] N=25000 kademlia churn=10.0% rep=False seed=25010102268
+  -> success=0.267 msgs=56.0 hops=23.13 alive=0.901 time=26.85s
+[rep 10/10] N=25000 kademlia churn=10.0% rep=False seed=25010102269
+  -> success=0.392 msgs=52.0 hops=20.39 alive=0.899 time=26.78s
+
+Guardado en data/tmp_25000_kademlia_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.369333     0.053755  52.985667    20.8605    0.898924
+        listo en 4m 29s
+[19/30] RUN   N=50000 kademlia churn=2 rep=False  17:05:27
+[rep 1/10] N=50000 kademlia churn=2.0% rep=False seed=50002171660
+  -> success=0.353 msgs=56.5 hops=21.64 alive=0.901 time=33.60s
+[rep 2/10] N=50000 kademlia churn=2.0% rep=False seed=50002171661
+  -> success=0.375 msgs=58.1 hops=21.44 alive=0.904 time=33.66s
+[rep 3/10] N=50000 kademlia churn=2.0% rep=False seed=50002171662
+  -> success=0.385 msgs=56.0 hops=21.12 alive=0.902 time=33.98s
+[rep 4/10] N=50000 kademlia churn=2.0% rep=False seed=50002171663
+  -> success=0.365 msgs=57.3 hops=21.57 alive=0.900 time=33.85s
+[rep 5/10] N=50000 kademlia churn=2.0% rep=False seed=50002171664
+  -> success=0.345 msgs=57.2 hops=22.06 alive=0.901 time=33.95s
+[rep 6/10] N=50000 kademlia churn=2.0% rep=False seed=50002171665
+  -> success=0.453 msgs=55.2 hops=19.65 alive=0.901 time=33.47s
+[rep 7/10] N=50000 kademlia churn=2.0% rep=False seed=50002171666
+  -> success=0.393 msgs=57.2 hops=21.08 alive=0.902 time=33.89s
+[rep 8/10] N=50000 kademlia churn=2.0% rep=False seed=50002171667
+  -> success=0.408 msgs=53.9 hops=20.49 alive=0.901 time=33.67s
+[rep 9/10] N=50000 kademlia churn=2.0% rep=False seed=50002171668
+  -> success=0.385 msgs=57.1 hops=21.20 alive=0.900 time=34.22s
+[rep 10/10] N=50000 kademlia churn=2.0% rep=False seed=50002171669
+  -> success=0.368 msgs=56.9 hops=21.53 alive=0.902 time=33.31s
+
+Guardado en data/tmp_50000_kademlia_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.383167     0.030966  56.546667  21.176833    0.901408
+        listo en 5m 42s
+[20/30] RUN   N=50000 kademlia churn=10 rep=False  17:11:09
+[rep 1/10] N=50000 kademlia churn=10.0% rep=False seed=50010177260
+  -> success=0.167 msgs=62.7 hops=25.75 alive=0.903 time=39.53s
+[rep 2/10] N=50000 kademlia churn=10.0% rep=False seed=50010177261
+  -> success=0.192 msgs=62.0 hops=25.12 alive=0.900 time=39.61s
+[rep 3/10] N=50000 kademlia churn=10.0% rep=False seed=50010177262
+  -> success=0.165 msgs=63.1 hops=25.76 alive=0.900 time=39.49s
+[rep 4/10] N=50000 kademlia churn=10.0% rep=False seed=50010177263
+  -> success=0.213 msgs=61.0 hops=24.63 alive=0.900 time=39.60s
+[rep 5/10] N=50000 kademlia churn=10.0% rep=False seed=50010177264
+  -> success=0.223 msgs=60.6 hops=24.38 alive=0.900 time=39.76s
+[rep 6/10] N=50000 kademlia churn=10.0% rep=False seed=50010177265
+  -> success=0.208 msgs=60.3 hops=24.70 alive=0.900 time=39.35s
+[rep 7/10] N=50000 kademlia churn=10.0% rep=False seed=50010177266
+  -> success=0.235 msgs=60.7 hops=23.98 alive=0.897 time=39.75s
+[rep 8/10] N=50000 kademlia churn=10.0% rep=False seed=50010177267
+  -> success=0.262 msgs=59.6 hops=23.57 alive=0.899 time=39.75s
+[rep 9/10] N=50000 kademlia churn=10.0% rep=False seed=50010177268
+  -> success=0.262 msgs=60.6 hops=23.62 alive=0.899 time=39.90s
+[rep 10/10] N=50000 kademlia churn=10.0% rep=False seed=50010177269
+  -> success=0.175 msgs=62.1 hops=25.42 alive=0.899 time=39.16s
+
+Guardado en data/tmp_50000_kademlia_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+kademlia        False      0.210167     0.035931  61.274667  24.693167    0.899768
+        listo en 6m 40s
+[21/30] RUN   N=1000 flooding churn=2 rep=False  17:17:49
+[rep 1/10] N=1000 flooding churn=2.0% rep=False seed=1002024660
+  -> success=0.772 msgs=601.0 hops=3.47 alive=0.919 time=0.20s
+[rep 2/10] N=1000 flooding churn=2.0% rep=False seed=1002024661
+  -> success=0.803 msgs=586.9 hops=3.39 alive=0.907 time=0.20s
+[rep 3/10] N=1000 flooding churn=2.0% rep=False seed=1002024662
+  -> success=0.868 msgs=545.5 hops=3.33 alive=0.906 time=0.17s
+[rep 4/10] N=1000 flooding churn=2.0% rep=False seed=1002024663
+  -> success=0.875 msgs=570.8 hops=3.36 alive=0.885 time=0.18s
+[rep 5/10] N=1000 flooding churn=2.0% rep=False seed=1002024664
+  -> success=0.792 msgs=602.8 hops=3.44 alive=0.908 time=0.20s
+[rep 6/10] N=1000 flooding churn=2.0% rep=False seed=1002024665
+  -> success=0.745 msgs=618.2 hops=3.56 alive=0.898 time=0.21s
+[rep 7/10] N=1000 flooding churn=2.0% rep=False seed=1002024666
+  -> success=0.890 msgs=538.5 hops=3.25 alive=0.904 time=0.17s
+[rep 8/10] N=1000 flooding churn=2.0% rep=False seed=1002024667
+  -> success=0.893 msgs=545.2 hops=3.31 alive=0.897 time=0.17s
+[rep 9/10] N=1000 flooding churn=2.0% rep=False seed=1002024668
+  -> success=0.882 msgs=600.6 hops=3.39 alive=0.910 time=0.18s
+[rep 10/10] N=1000 flooding churn=2.0% rep=False seed=1002024669
+  -> success=0.793 msgs=561.8 hops=3.33 alive=0.894 time=0.19s
+
+Guardado en data/tmp_1000_flooding_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+flooding        False      0.831333     0.055688   577.1295     3.3845      0.9028
+        listo en 0m 2s
+[22/30] RUN   N=1000 flooding churn=10 rep=False  17:17:51
+[rep 1/10] N=1000 flooding churn=10.0% rep=False seed=1010030260
+  -> success=0.335 msgs=830.6 hops=4.19 alive=0.898 time=0.34s
+[rep 2/10] N=1000 flooding churn=10.0% rep=False seed=1010030261
+  -> success=0.397 msgs=800.4 hops=4.03 alive=0.898 time=0.33s
+[rep 3/10] N=1000 flooding churn=10.0% rep=False seed=1010030262
+  -> success=0.368 msgs=813.7 hops=4.21 alive=0.909 time=0.33s
+[rep 4/10] N=1000 flooding churn=10.0% rep=False seed=1010030263
+  -> success=0.482 msgs=751.2 hops=4.33 alive=0.887 time=0.30s
+[rep 5/10] N=1000 flooding churn=10.0% rep=False seed=1010030264
+  -> success=0.642 msgs=676.4 hops=3.73 alive=0.893 time=0.25s
+[rep 6/10] N=1000 flooding churn=10.0% rep=False seed=1010030265
+  -> success=0.362 msgs=822.7 hops=4.09 alive=0.909 time=0.34s
+[rep 7/10] N=1000 flooding churn=10.0% rep=False seed=1010030266
+  -> success=0.412 msgs=798.5 hops=4.02 alive=0.910 time=0.32s
+[rep 8/10] N=1000 flooding churn=10.0% rep=False seed=1010030267
+  -> success=0.395 msgs=805.1 hops=4.00 alive=0.896 time=0.32s
+[rep 9/10] N=1000 flooding churn=10.0% rep=False seed=1010030268
+  -> success=0.512 msgs=736.0 hops=3.87 alive=0.895 time=0.29s
+[rep 10/10] N=1000 flooding churn=10.0% rep=False seed=1010030269
+  -> success=0.417 msgs=791.4 hops=4.00 alive=0.907 time=0.32s
+
+Guardado en data/tmp_1000_flooding_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+flooding        False         0.432     0.090951 782.598167      4.048      0.9002
+        listo en 0m 4s
+[23/30] RUN   N=5000 flooding churn=2 rep=False  17:17:55
+[rep 1/10] N=5000 flooding churn=2.0% rep=False seed=5002036660
+  -> success=0.805 msgs=2965.0 hops=4.14 alive=0.899 time=1.04s
+[rep 2/10] N=5000 flooding churn=2.0% rep=False seed=5002036661
+  -> success=0.763 msgs=3210.0 hops=4.26 alive=0.903 time=1.15s
+[rep 3/10] N=5000 flooding churn=2.0% rep=False seed=5002036662
+  -> success=0.813 msgs=2882.5 hops=4.11 alive=0.900 time=1.02s
+[rep 4/10] N=5000 flooding churn=2.0% rep=False seed=5002036663
+  -> success=0.827 msgs=2800.4 hops=4.03 alive=0.894 time=0.97s
+[rep 5/10] N=5000 flooding churn=2.0% rep=False seed=5002036664
+  -> success=0.735 msgs=3113.5 hops=4.30 alive=0.901 time=1.15s
+[rep 6/10] N=5000 flooding churn=2.0% rep=False seed=5002036665
+  -> success=0.737 msgs=3147.5 hops=4.27 alive=0.900 time=1.15s
+[rep 7/10] N=5000 flooding churn=2.0% rep=False seed=5002036666
+  -> success=0.913 msgs=2718.9 hops=3.96 alive=0.896 time=0.88s
+[rep 8/10] N=5000 flooding churn=2.0% rep=False seed=5002036667
+  -> success=0.875 msgs=2814.1 hops=4.00 alive=0.908 time=0.95s
+[rep 9/10] N=5000 flooding churn=2.0% rep=False seed=5002036668
+  -> success=0.935 msgs=2695.4 hops=3.95 alive=0.906 time=0.85s
+[rep 10/10] N=5000 flooding churn=2.0% rep=False seed=5002036669
+  -> success=0.807 msgs=3014.5 hops=4.17 alive=0.902 time=1.06s
+
+Guardado en data/tmp_5000_flooding_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std   msgs_mean  hops_mean  alive_mean
+flooding        False         0.821     0.068979 2936.180833   4.118833       0.901
+        listo en 0m 10s
+[24/30] RUN   N=5000 flooding churn=10 rep=False  17:18:05
+[rep 1/10] N=5000 flooding churn=10.0% rep=False seed=5010042260
+  -> success=0.210 msgs=4504.3 hops=5.27 alive=0.901 time=2.06s
+[rep 2/10] N=5000 flooding churn=10.0% rep=False seed=5010042261
+  -> success=0.302 msgs=4281.9 hops=5.03 alive=0.903 time=1.93s
+[rep 3/10] N=5000 flooding churn=10.0% rep=False seed=5010042262
+  -> success=0.450 msgs=3789.1 hops=4.82 alive=0.907 time=1.64s
+[rep 4/10] N=5000 flooding churn=10.0% rep=False seed=5010042263
+  -> success=0.448 msgs=3940.6 hops=4.75 alive=0.897 time=1.70s
+[rep 5/10] N=5000 flooding churn=10.0% rep=False seed=5010042264
+  -> success=0.393 msgs=4110.9 hops=4.92 alive=0.904 time=1.79s
+[rep 6/10] N=5000 flooding churn=10.0% rep=False seed=5010042265
+  -> success=0.342 msgs=4103.3 hops=4.89 alive=0.906 time=1.83s
+[rep 7/10] N=5000 flooding churn=10.0% rep=False seed=5010042266
+  -> success=0.387 msgs=4088.0 hops=5.03 alive=0.896 time=1.81s
+[rep 8/10] N=5000 flooding churn=10.0% rep=False seed=5010042267
+  -> success=0.483 msgs=3857.1 hops=4.75 alive=0.901 time=1.64s
+[rep 9/10] N=5000 flooding churn=10.0% rep=False seed=5010042268
+  -> success=0.482 msgs=3622.6 hops=4.63 alive=0.898 time=1.56s
+[rep 10/10] N=5000 flooding churn=10.0% rep=False seed=5010042269
+  -> success=0.425 msgs=3925.7 hops=4.71 alive=0.905 time=1.71s
+
+Guardado en data/tmp_5000_flooding_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+flooding        False      0.392167     0.086831  4022.3485   4.879833     0.90178
+        listo en 0m 18s
+[25/30] RUN   N=10000 flooding churn=2 rep=False  17:18:23
+[rep 1/10] N=10000 flooding churn=2.0% rep=False seed=10002051660
+  -> success=0.845 msgs=5569.4 hops=4.38 alive=0.897 time=2.03s
+[rep 2/10] N=10000 flooding churn=2.0% rep=False seed=10002051661
+  -> success=0.872 msgs=5747.6 hops=4.39 alive=0.900 time=2.05s
+[rep 3/10] N=10000 flooding churn=2.0% rep=False seed=10002051662
+  -> success=0.798 msgs=6138.9 hops=4.51 alive=0.901 time=2.30s
+[rep 4/10] N=10000 flooding churn=2.0% rep=False seed=10002051663
+  -> success=0.737 msgs=6073.4 hops=4.57 alive=0.902 time=2.43s
+[rep 5/10] N=10000 flooding churn=2.0% rep=False seed=10002051664
+  -> success=0.807 msgs=5897.4 hops=4.50 alive=0.900 time=2.20s
+[rep 6/10] N=10000 flooding churn=2.0% rep=False seed=10002051665
+  -> success=0.870 msgs=5486.7 hops=4.35 alive=0.896 time=1.95s
+[rep 7/10] N=10000 flooding churn=2.0% rep=False seed=10002051666
+  -> success=0.923 msgs=5619.1 hops=4.34 alive=0.905 time=1.92s
+[rep 8/10] N=10000 flooding churn=2.0% rep=False seed=10002051667
+  -> success=0.830 msgs=5675.9 hops=4.41 alive=0.908 time=2.12s
+[rep 9/10] N=10000 flooding churn=2.0% rep=False seed=10002051668
+  -> success=0.772 msgs=6342.3 hops=4.60 alive=0.900 time=2.43s
+[rep 10/10] N=10000 flooding churn=2.0% rep=False seed=10002051669
+  -> success=0.842 msgs=5745.5 hops=4.45 alive=0.899 time=2.10s
+
+Guardado en data/tmp_10000_flooding_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std  msgs_mean  hops_mean  alive_mean
+flooding        False        0.8295     0.053818   5829.612     4.4505     0.90084
+        listo en 0m 22s
+[26/30] RUN   N=10000 flooding churn=10 rep=False  17:18:45
+[rep 1/10] N=10000 flooding churn=10.0% rep=False seed=10010057260
+  -> success=0.375 msgs=8130.5 hops=5.30 alive=0.899 time=3.82s
+[rep 2/10] N=10000 flooding churn=10.0% rep=False seed=10010057261
+  -> success=0.402 msgs=8008.5 hops=5.26 alive=0.897 time=3.73s
+[rep 3/10] N=10000 flooding churn=10.0% rep=False seed=10010057262
+  -> success=0.488 msgs=7552.5 hops=5.09 alive=0.894 time=3.43s
+[rep 4/10] N=10000 flooding churn=10.0% rep=False seed=10010057263
+  -> success=0.398 msgs=8004.4 hops=5.26 alive=0.903 time=3.73s
+[rep 5/10] N=10000 flooding churn=10.0% rep=False seed=10010057264
+  -> success=0.482 msgs=7575.8 hops=5.09 alive=0.900 time=3.45s
+[rep 6/10] N=10000 flooding churn=10.0% rep=False seed=10010057265
+  -> success=0.405 msgs=8010.7 hops=5.29 alive=0.899 time=3.76s
+[rep 7/10] N=10000 flooding churn=10.0% rep=False seed=10010057266
+  -> success=0.428 msgs=8036.6 hops=5.27 alive=0.899 time=3.72s
+[rep 8/10] N=10000 flooding churn=10.0% rep=False seed=10010057267
+  -> success=0.328 msgs=8272.8 hops=5.37 alive=0.903 time=4.01s
+[rep 9/10] N=10000 flooding churn=10.0% rep=False seed=10010057268
+  -> success=0.437 msgs=7946.7 hops=5.22 alive=0.901 time=3.65s
+[rep 10/10] N=10000 flooding churn=10.0% rep=False seed=10010057269
+  -> success=0.420 msgs=7709.2 hops=5.20 alive=0.897 time=3.60s
+
+Guardado en data/tmp_10000_flooding_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std   msgs_mean  hops_mean  alive_mean
+flooding        False      0.416333     0.047309 7924.770167     5.2355      0.8992
+        listo en 0m 38s
+[27/30] RUN   N=25000 flooding churn=2 rep=False  17:19:23
+[rep 1/10] N=25000 flooding churn=2.0% rep=False seed=25002096660
+  -> success=0.855 msgs=14031.5 hops=4.80 alive=0.904 time=5.85s
+[rep 2/10] N=25000 flooding churn=2.0% rep=False seed=25002096661
+  -> success=0.888 msgs=13865.5 hops=4.77 alive=0.903 time=5.51s
+[rep 3/10] N=25000 flooding churn=2.0% rep=False seed=25002096662
+  -> success=0.822 msgs=14119.5 hops=4.81 alive=0.901 time=6.01s
+[rep 4/10] N=25000 flooding churn=2.0% rep=False seed=25002096663
+  -> success=0.742 msgs=15838.0 hops=5.00 alive=0.902 time=7.26s
+[rep 5/10] N=25000 flooding churn=2.0% rep=False seed=25002096664
+  -> success=0.867 msgs=14061.9 hops=4.80 alive=0.901 time=5.72s
+[rep 6/10] N=25000 flooding churn=2.0% rep=False seed=25002096665
+  -> success=0.780 msgs=14944.4 hops=4.88 alive=0.902 time=6.61s
+[rep 7/10] N=25000 flooding churn=2.0% rep=False seed=25002096666
+  -> success=0.845 msgs=14826.1 hops=4.83 alive=0.903 time=6.15s
+[rep 8/10] N=25000 flooding churn=2.0% rep=False seed=25002096667
+  -> success=0.827 msgs=14876.4 hops=4.92 alive=0.901 time=6.28s
+[rep 9/10] N=25000 flooding churn=2.0% rep=False seed=25002096668
+  -> success=0.813 msgs=14561.8 hops=4.85 alive=0.905 time=6.26s
+[rep 10/10] N=25000 flooding churn=2.0% rep=False seed=25002096669
+  -> success=0.837 msgs=15364.7 hops=4.93 alive=0.903 time=6.48s
+
+Guardado en data/tmp_25000_flooding_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std    msgs_mean  hops_mean  alive_mean
+flooding        False        0.8275     0.042479 14648.977167   4.859167    0.902512
+        listo en 1m 2s
+[28/30] RUN   N=25000 flooding churn=10 rep=False  17:20:25
+[rep 1/10] N=25000 flooding churn=10.0% rep=False seed=25010102260
+  -> success=0.498 msgs=18828.3 hops=5.53 alive=0.897 time=10.07s
+[rep 2/10] N=25000 flooding churn=10.0% rep=False seed=25010102261
+  -> success=0.512 msgs=17915.0 hops=5.46 alive=0.900 time=9.67s
+[rep 3/10] N=25000 flooding churn=10.0% rep=False seed=25010102262
+  -> success=0.380 msgs=20684.4 hops=5.77 alive=0.895 time=11.50s
+[rep 4/10] N=25000 flooding churn=10.0% rep=False seed=25010102263
+  -> success=0.402 msgs=20150.7 hops=5.71 alive=0.897 time=11.30s
+[rep 5/10] N=25000 flooding churn=10.0% rep=False seed=25010102264
+  -> success=0.463 msgs=18887.4 hops=5.46 alive=0.899 time=10.45s
+[rep 6/10] N=25000 flooding churn=10.0% rep=False seed=25010102265
+  -> success=0.322 msgs=20904.8 hops=5.84 alive=0.898 time=12.03s
+[rep 7/10] N=25000 flooding churn=10.0% rep=False seed=25010102266
+  -> success=0.422 msgs=19468.2 hops=5.64 alive=0.899 time=10.75s
+[rep 8/10] N=25000 flooding churn=10.0% rep=False seed=25010102267
+  -> success=0.452 msgs=19157.0 hops=5.51 alive=0.897 time=10.44s
+[rep 9/10] N=25000 flooding churn=10.0% rep=False seed=25010102268
+  -> success=0.452 msgs=19760.0 hops=5.62 alive=0.902 time=10.68s
+[rep 10/10] N=25000 flooding churn=10.0% rep=False seed=25010102269
+  -> success=0.275 msgs=21735.2 hops=6.01 alive=0.900 time=12.50s
+
+Guardado en data/tmp_25000_flooding_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std    msgs_mean  hops_mean  alive_mean
+flooding        False      0.417667     0.075278 19749.100833      5.655    0.898388
+        listo en 1m 50s
+[29/30] RUN   N=50000 flooding churn=2 rep=False  17:22:15
+[rep 1/10] N=50000 flooding churn=2.0% rep=False seed=50002171660
+  -> success=0.842 msgs=27012.9 hops=5.09 alive=0.901 time=14.16s
+[rep 2/10] N=50000 flooding churn=2.0% rep=False seed=50002171661
+  -> success=0.743 msgs=31716.2 hops=5.38 alive=0.901 time=18.12s
+[rep 3/10] N=50000 flooding churn=2.0% rep=False seed=50002171662
+  -> success=0.935 msgs=25880.7 hops=4.93 alive=0.905 time=11.99s
+[rep 4/10] N=50000 flooding churn=2.0% rep=False seed=50002171663
+  -> success=0.762 msgs=30726.0 hops=5.32 alive=0.900 time=17.37s
+[rep 5/10] N=50000 flooding churn=2.0% rep=False seed=50002171664
+  -> success=0.712 msgs=30425.3 hops=5.37 alive=0.901 time=18.18s
+[rep 6/10] N=50000 flooding churn=2.0% rep=False seed=50002171665
+  -> success=0.782 msgs=29932.2 hops=5.28 alive=0.901 time=16.69s
+[rep 7/10] N=50000 flooding churn=2.0% rep=False seed=50002171666
+  -> success=0.893 msgs=28639.1 hops=5.10 alive=0.901 time=13.99s
+[rep 8/10] N=50000 flooding churn=2.0% rep=False seed=50002171667
+  -> success=0.902 msgs=27304.2 hops=5.00 alive=0.902 time=13.36s
+[rep 9/10] N=50000 flooding churn=2.0% rep=False seed=50002171668
+  -> success=0.803 msgs=29853.8 hops=5.22 alive=0.901 time=16.42s
+[rep 10/10] N=50000 flooding churn=2.0% rep=False seed=50002171669
+  -> success=0.728 msgs=31424.5 hops=5.39 alive=0.902 time=18.34s
+
+Guardado en data/tmp_50000_flooding_2_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std    msgs_mean  hops_mean  alive_mean
+flooding        False      0.810167      0.07884 29291.474667   5.208333    0.901546
+        listo en 2m 39s
+[30/30] RUN   N=50000 flooding churn=10 rep=False  17:24:54
+[rep 1/10] N=50000 flooding churn=10.0% rep=False seed=50010177260
+  -> success=0.457 msgs=38458.2 hops=5.99 alive=0.900 time=26.78s
+[rep 2/10] N=50000 flooding churn=10.0% rep=False seed=50010177261
+  -> success=0.400 msgs=40029.2 hops=6.13 alive=0.900 time=29.32s
+[rep 3/10] N=50000 flooding churn=10.0% rep=False seed=50010177262
+  -> success=0.452 msgs=39582.2 hops=6.04 alive=0.901 time=25.98s
+[rep 4/10] N=50000 flooding churn=10.0% rep=False seed=50010177263
+  -> success=0.430 msgs=38964.8 hops=6.03 alive=0.899 time=25.89s
+[rep 5/10] N=50000 flooding churn=10.0% rep=False seed=50010177264
+  -> success=0.432 msgs=39310.4 hops=6.04 alive=0.900 time=26.42s
+[rep 6/10] N=50000 flooding churn=10.0% rep=False seed=50010177265
+  -> success=0.357 msgs=41086.2 hops=6.21 alive=0.899 time=28.05s
+[rep 7/10] N=50000 flooding churn=10.0% rep=False seed=50010177266
+  -> success=0.457 msgs=38675.9 hops=6.01 alive=0.900 time=25.37s
+[rep 8/10] N=50000 flooding churn=10.0% rep=False seed=50010177267
+  -> success=0.405 msgs=39986.7 hops=6.12 alive=0.900 time=27.05s
+[rep 9/10] N=50000 flooding churn=10.0% rep=False seed=50010177268
+  -> success=0.408 msgs=40317.8 hops=6.14 alive=0.902 time=26.91s
+[rep 10/10] N=50000 flooding churn=10.0% rep=False seed=50010177269
+  -> success=0.455 msgs=39274.9 hops=6.04 alive=0.898 time=25.70s
+
+Guardado en data/tmp_50000_flooding_10_no.csv
+=== RESUMEN ===
+    mode  replication  success_mean  success_std    msgs_mean  hops_mean  alive_mean
+flooding        False      0.425167     0.032758 39568.624667     6.0745    0.899836
+        listo en 4m 28s
+Suite completa -> data/results_completos.csv
